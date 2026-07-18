@@ -1,0 +1,181 @@
+@import "tailwindcss";
+
+:root {
+  --bg-0: #0a0d14;
+  --bg-1: #111820;
+  --bg-2: #1a2030;
+  --bg-3: #242e3e;
+  --tx-0: #f5f0e8;
+  --tx-1: #c8bfa8;
+  --tx-2: #8a8070;
+  --tx-3: #5a5448;
+  --ac-gold: #c8993a;
+  --ac-gold-light: #e8c060;
+  --ac-gold-dim: #8a6a20;
+  --positive: #3d8b5e;
+  --caution: #c89040;
+  --negative: #b84040;
+  --info: #4a7ab5;
+  font-family:
+    "Noto Sans SC",
+    "PingFang SC",
+    "Microsoft YaHei",
+    sans-serif;
+  color: var(--tx-0);
+  background: var(--bg-0);
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+#root {
+  isolation: isolate;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at top, rgba(74, 122, 181, 0.1), transparent 35%),
+    radial-gradient(circle at bottom, rgba(200, 153, 58, 0.12), transparent 32%),
+    var(--bg-0);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+button,
+textarea {
+  font: inherit;
+}
+
+.font-serif {
+  font-family:
+    "Noto Serif SC",
+    "Songti SC",
+    "STSong",
+    serif;
+}
+
+.text-gold-gradient {
+  background: linear-gradient(135deg, #c8993a, #e8c060, #c8993a, #e0b050);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.glass-panel {
+  background:
+    linear-gradient(180deg, rgba(26, 32, 48, 0.92), rgba(12, 16, 24, 0.84));
+  box-shadow:
+    0 0 22px rgba(200, 153, 58, 0.06),
+    inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(22px);
+}
+
+.gold-button {
+  border-radius: 9999px;
+  border: 1px solid rgba(232, 192, 96, 0.35);
+  background:
+    linear-gradient(135deg, rgba(200, 153, 58, 0.24), rgba(232, 192, 96, 0.12));
+  color: var(--tx-0);
+  padding: 0.75rem 1.25rem;
+  transition:
+    transform 160ms ease,
+    box-shadow 160ms ease,
+    border-color 160ms ease;
+}
+
+.gold-button:hover {
+  transform: translateY(-1px);
+  border-color: rgba(232, 192, 96, 0.58);
+  box-shadow: 0 0 24px rgba(200, 153, 58, 0.15);
+}
+
+.hex-card {
+  background:
+    linear-gradient(180deg, rgba(17, 24, 32, 0.92), rgba(10, 13, 20, 0.82));
+  box-shadow:
+    0 0 20px rgba(200, 153, 58, 0.08),
+    0 0 60px rgba(200, 153, 58, 0.04);
+}
+
+.divider-line {
+  height: 1px;
+  width: 100%;
+  background: linear-gradient(90deg, transparent, rgba(200, 153, 58, 0.32), transparent);
+}
+
+.ink-brush {
+  background:
+    radial-gradient(circle at 20% 10%, rgba(255, 255, 255, 0.06), transparent 25%),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.05), transparent 45%, rgba(200, 153, 58, 0.02) 80%, transparent);
+  filter: blur(16px);
+  opacity: 0.22;
+}
+
+.assistant-line {
+  border-left: 1px solid rgba(200, 153, 58, 0.18);
+  padding-left: 1rem;
+}
+
+.markdown-body {
+  color: var(--tx-0);
+  font-size: 0.96rem;
+  line-height: 1.9;
+}
+
+.markdown-body p {
+  margin: 0.8rem 0;
+}
+
+.markdown-body ul {
+  margin: 0.8rem 0;
+  padding-left: 1.2rem;
+}
+
+.markdown-body li {
+  margin: 0.25rem 0;
+}
+
+.markdown-body strong {
+  color: var(--ac-gold-light);
+  font-weight: 600;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(10, 13, 20, 0.42);
+}
+
+::-webkit-scrollbar-thumb {
+  border-radius: 9999px;
+  background: rgba(200, 153, 58, 0.28);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(200, 153, 58, 0.42);
+}
+
+@supports (padding: max(0px)) {
+  body {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}
