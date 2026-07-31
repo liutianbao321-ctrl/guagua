@@ -1,0 +1,13 @@
+Guagua
+Copyright 2026 Guagua contributors
+
+This product includes software developed by the Apache Software Foundation
+and other open-source projects identified by their package metadata and lockfiles.
+
+The names, symbols and classical text excerpts in data/64gua.json are drawn
+from the public-domain classical Chinese text of the I Ching (Zhou Yi).
+The project-specific JSON arrangement and software integration are provided
+under the Apache License 2.0.
+
+Third-party trademarks and project names remain the property of their
+respective owners. No endorsement is implied.

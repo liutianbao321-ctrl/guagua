@@ -1,0 +1,12 @@
+{
+  "name": "guagua",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@11.9.0",
+  "scripts": {
+    "dev:web": "pnpm --dir apps/web dev",
+    "build:web": "pnpm --dir apps/web build",
+    "dev:api": "cd apps/api && ./.venv/bin/uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload",
+    "lint:web": "pnpm --dir apps/web lint"
+  }
+}
